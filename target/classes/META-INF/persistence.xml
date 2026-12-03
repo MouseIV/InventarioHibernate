@@ -11,11 +11,10 @@
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
         
         <properties>
-            <!-- Conexión a tu contenedor Docker -->
+            <!-- El driver JDBC sigue siendo obligatorio -->
             <property name="jakarta.persistence.jdbc.driver" value="org.mariadb.jdbc.Driver"/>
-            <property name="jakarta.persistence.jdbc.url" value="jdbc:mariadb://localhost:3307/inventario"/>
-            <property name="jakarta.persistence.jdbc.user" value="alumno"/>
-            <property name="jakarta.persistence.jdbc.password" value="alumno"/>
+            
+            <!-- Las credenciales se cargan automáticamente desde src/main/resources/hibernate.properties (ignorado por git) -->
             
             <property name="hibernate.hbm2ddl.auto" value="validate"/>
             <property name="hibernate.show_sql" value="true"/>

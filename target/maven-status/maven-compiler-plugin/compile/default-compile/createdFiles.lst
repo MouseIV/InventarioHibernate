@@ -1,5 +1,5 @@
-com\example\CategoriaDAO.class
 com\example\Main.class
-com\example\Material.class
 com\example\Categoria.class
 com\example\MaterialDAO.class
+com\example\CategoriaDAO.class
+com\example\Material.class

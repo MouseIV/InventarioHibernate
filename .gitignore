@@ -1,0 +1,14 @@
+# Compilación
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Datos sensibles (Externalizados)
+src/main/resources/hibernate.properties
+
+# Documentación con datos personales y capturas
+*.docx
+RESPUESTAS_PRUEBA.md
